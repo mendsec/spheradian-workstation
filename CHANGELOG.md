@@ -13,6 +13,9 @@ Versioning follows [Semantic Versioning](https://semver.org/) and advances only 
 - Complete 2D Planisphere design, architecture, UI/UX, and least-privilege security documentation (`docs/00..04`).
 - `VERSION` (`0.1.0-alpha.1`), `SECURITY.md`, `pyproject.toml`, `.pre-commit-config.yaml`, and gated CI/Release GitHub Actions workflows.
 
+### Changed
+- The test VM accepts SSH only from the local machine and only with its own key, `sudo` asks for a password created per VM, and the VM user is no longer in the `input` and `admin` groups. Existing VMs must be recreated to get the new login.
+
 ## [0.1.0-alpha.1] - 2026-12-06
 ### Added
 - Design tokens (`tokens/spheradian-workstation.json`) synchronized with Spheradian `15-visual-system.md` + Workstation OS FUI.
