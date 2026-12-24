@@ -5,6 +5,7 @@ Versioning follows [Semantic Versioning](https://semver.org/) and advances only 
 
 ## [Unreleased]
 ### Added
+- `LICENSE` (Apache-2.0), and `patches/niri/LICENSE` (GPL-3.0) for the `niri` patches.
 - Rust patch `patches/niri/0001-hot-edge-panning.patch` for `niri` (`<= 4 px` left/right hot-edge horizontal ribbon panning).
 - Spheradian GLSL warp/teleport shaders (`window-open` `140 ms`, `window-close` `120 ms`) in `niri/config.kdl`.
 - ChromeOS-inspired bottom Shelf (`waybar`) with `⚙ LAYOUT` options menu (`scripts/layout-menu.sh`) and interactive Trust Domain switcher (`scripts/domain-switcher.sh`).

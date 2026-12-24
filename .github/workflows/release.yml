@@ -46,7 +46,7 @@ jobs:
         run: |
           mkdir -p release-artifacts
           tar -czf "release-artifacts/spheradian-workstation-${REF_NAME}.tar.gz" \
-            VERSION CHANGELOG.md README.md tokens/ niri/ applets/ desklets/ scripts/ dist/Spheradian-Workstation/
+            VERSION LICENSE CHANGELOG.md README.md tokens/ niri/ applets/ desklets/ scripts/ dist/Spheradian-Workstation/
           (cd release-artifacts && sha256sum *.tar.gz > SHA256SUMS.txt)
 
       - name: Publish GitHub Release

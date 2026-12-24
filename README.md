@@ -41,4 +41,4 @@ To apply the GTK/Cinnamon theme on a host Cinnamon session (with automatic `dcon
 
 ## License
 
-Apache-2.0
+Apache-2.0; see [LICENSE](LICENSE). The patches in `patches/niri/` modify [niri](https://github.com/niri-wm/niri) and are under GPL-3.0 instead; see [patches/niri/LICENSE](patches/niri/LICENSE).
