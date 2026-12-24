@@ -9,7 +9,6 @@ import shutil
 import subprocess  # noqa: S404
 from typing import Any
 
-
 ID_RE = re.compile(r"\(id:(\d+)\)\s*$")
 
 
