@@ -1,12 +1,10 @@
 """Unit tests for the Spheradian-Workstation Cinnamon theme builder."""
 
-import json
 import tempfile
 import unittest
 from pathlib import Path
 
 from scripts.build_theme import build_theme, load_tokens
-
 
 ROOT = Path(__file__).resolve().parent.parent
 TOKENS_PATH = ROOT / "tokens" / "spheradian-workstation.json"
