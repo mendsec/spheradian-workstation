@@ -27,6 +27,9 @@ python3 -m unittest discover -s tests -v
 # Launch isolated Debian Trixie test VM (Niri Wayland with SDL2 GL)
 ./vm/setup-vm.sh
 ./vm/run-vm.sh --gl
+
+# Connect to it (setup-vm.sh creates a key and a password for each VM)
+ssh -i ~/VMs/spheradian-test/id_ed25519 -p 2222 spheradian@127.0.0.1
 ```
 
 To apply the GTK/Cinnamon theme on a host Cinnamon session (with automatic `dconf` backup & rollback):

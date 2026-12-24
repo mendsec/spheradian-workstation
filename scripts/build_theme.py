@@ -8,7 +8,6 @@ import json
 from pathlib import Path
 from typing import Any
 
-
 ROOT = Path(__file__).resolve().parent.parent
 DEFAULT_TOKENS = ROOT / "tokens" / "spheradian-workstation.json"
 DEFAULT_OUTPUT = ROOT / "dist" / "Spheradian-Workstation"
